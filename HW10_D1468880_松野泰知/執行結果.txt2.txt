@@ -1,0 +1,7 @@
+請輸入完整學號：D1468880
+學號：D1468880
+預設參數測試： SALE-TEST8 (10% OFF)
+原始=' vip8 ' -> PROMO-VIP8 (15% OFF)
+原始='new8' -> PROMO-NEW8 (15% OFF)
+原始='  flash0  ' -> PROMO-FLASH0 (15% OFF)
+原始='member16' -> PROMO-MEMBER16 (15% OFF)
